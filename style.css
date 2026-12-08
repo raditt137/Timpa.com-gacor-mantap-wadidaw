@@ -361,6 +361,29 @@ a {
       line-height: 1.17;
     }
 
+    .news-references {
+      border-top: 1px solid #dfe3e8;
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+    }
+
+    .news-references h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: .75rem;
+    }
+
+    .news-references ol {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    .news-references li {
+      margin-bottom: .65rem;
+      line-height: 1.55;
+    }
+
     .story-meta {
       color: var(--timpa-muted);
       font-size: .72rem;

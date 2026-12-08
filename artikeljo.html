@@ -1,0 +1,242 @@
+<!doctype html> 
+<html lang="id"> 
+<head> 
+  <meta charset="utf-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"> 
+  <title>Timpa.com</title> 
+  
+  <!-- CSS Bootstrap 5.3.3 dari CDN --> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous"> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  
+
+<link rel="stylesheet" href="style.css">
+  
+</head> 
+<body> 
+  
+  <div class="utility-bar">
+    <div class="container d-flex justify-content-between py-2">
+      <span>Senin, 2 November 2026</span>
+      <span class="d-none d-sm-inline">Berita hari ini, untuk semua</span>
+    </div>
+  </div>
+
+  <header class="container brand-row d-flex align-items-center justify-content-between">
+    <a class="d-inline-flex flex-column" href="index.html" aria-label="Timpa.com beranda">
+      <span class="brand-mark">Timpa<span>.com</span></span>
+      <span class="brand-tagline">Tajam · Terpercaya · Terdepan</span>
+    </a>
+    <form class="d-flex align-items-center flex-grow-1 ms-4 border-dark" role="search" action="search-page.html" method="get">
+      <label class="visually-hidden" for="site-search">Cari berita</label>
+      <input class="form-control search-input flex-grow-1" id="site-search" type="search" name="q" placeholder="Cari berita..." aria-label="Cari berita">
+      <button class="btn search-button ms-2" type="submit" aria-label="Cari berita">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path stroke-linecap="round" d="m16 16 4 4"></path>
+        </svg>
+      </button>
+    </form>
+    <div class="dropdown profile-dropdown ms-2">
+      <button class="btn login-button d-inline-flex align-items-center justify-content-center p-2" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Buka menu akun">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 21a7 7 0 0 1 14 0"></path>
+        </svg>
+      </button>
+      <div class="dropdown-menu dropdown-menu-end profile-menu">
+        <div class="profile-menu-header">
+          <span class="profile-avatar" aria-hidden="true">T</span>
+          <div>
+            <strong>Mustofa Ganteng</strong>
+            <a href="mailto:mustofagantenggacor@gmail.com">mustofagantenggacor@gmail.com</a>
+          </div>
+        </div>
+        <button type="button" class="dropdown-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.75h12a1 1 0 0 1 1 1V21l-7-4-7 4V4.75a1 1 0 0 1 1-1Z"></path></svg>
+          Konten yang disimpan
+        </button>
+        <button type="button" class="dropdown-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v10H4V10h3Zm3 10h7.2a2 2 0 0 0 1.94-1.52l1.5-6A2 2 0 0 0 18.7 10H14l.7-3.1A2.4 2.4 0 0 0 12.35 4L8 10v10Z"></path></svg>
+          Konten yang disukai
+        </button>
+        <button type="button" class="dropdown-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path><circle cx="9" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="8" cy="18" r="2"></circle></svg>
+          Atur Minat
+        </button>
+        <button type="button" class="dropdown-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          Atur mode
+        </button>
+        <button type="button" class="dropdown-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v12H9l-5 3v-15Z"></path><path d="m12 8 1.1 2.2 2.4.35-1.75 1.7.4 2.4L12 13.5l-2.15 1.15.4-2.4-1.75-1.7 2.4-.35L12 8Z"></path></svg>
+          Berikan Masukan
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-lg main-nav" aria-label="Navigasi utama">
+    <div class="container">
+      <button class="navbar-toggler py-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Buka navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown column-dropdown">
+            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Kolom
+            </button>
+            <ul class="dropdown-menu nav-column-menu profile-menu">
+              <li><a class="dropdown-item" href="kolumnis.html">Kolumnis</a></li>
+              <li><a class="dropdown-item" href="indeks.html">Indeks</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Nasional">Nasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Regional">Regional</a></li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Ekonomi">Ekonomi</a></li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Tekno">Tekno</a></li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Lifestyle">Lifestyle</a></li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Olahraga">Olahraga</a></li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Otomotif">Otomotif</a></li>
+          <li class="nav-item"><a class="nav-link" href="search-page.html?q=Food">Food</a></li>
+          <li class="nav-item"><a class="nav-link" href="hoaks.html">Cek Fakta</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <div class="row">
+      <div class="col-lg-8">
+        <article class="news-article">
+          <h1 class="news-title">Politik Dinasti dalam Perspektif Demokrasi dan Konstitusi di Indonesia</h1>
+          <p class="news-meta">Oleh Joshua Farel | 8 Desember 2026</p>
+          <img src="assets/img/foto2.webp" alt="Gambar Berita Prabowo" class="img-fluid mb-3">
+          <p>Demokrasi merupakan prinsip utama dalam penyelenggaraan negara Indonesia. Sebagaimana ditegaskan dalam Pasal 1 ayat (2) UUD 1945, kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Artinya, kekuasaan pemerintahan harus berasal dari rakyat dan digunakan untuk kepentingan masyarakat.</p>
+
+          <p>Namun, perkembangan politik Indonesia masih menghadapi persoalan, salah satunya fenomena politik dinasti. Praktik ini terjadi ketika kekuasaan politik cenderung dikuasai oleh anggota keluarga atau kerabat pejabat yang sedang maupun pernah menduduki jabatan publik.</p>
+
+          <p>Pada dasarnya, setiap warga negara memiliki hak yang sama untuk berpartisipasi dalam pemerintahan. Pasal 28D ayat (3) UUD 1945 menjamin kesempatan yang sama bagi setiap warga negara dalam pemerintahan. Oleh karena itu, seseorang tidak dapat kehilangan hak politiknya hanya karena memiliki hubungan keluarga dengan pejabat negara.</p>
+
+          <p>Meskipun demikian, hak politik tidak boleh dijadikan alasan untuk membenarkan penyalahgunaan kekuasaan. Persoalan muncul ketika jabatan, fasilitas negara, dan pengaruh politik digunakan untuk memberikan keuntungan kepada anggota keluarga. Praktik tersebut dapat menciptakan persaingan yang tidak sehat dan mengurangi kesempatan masyarakat lain untuk memperoleh jabatan publik.</p>
+
+          <p>Dalam penelitian berjudul <em>The Irony of Indonesia's Democracy: The Rise of Dynastic Politics in the Post-Suharto Era</em> (2023), Yoes C. Kenawas menjelaskan perkembangan politik dinasti di Indonesia setelah era Reformasi. Fenomena ini menjadi tantangan bagi demokrasi karena berpotensi memperkuat oligarki dan nepotisme.</p>
+
+          <p>Persoalan politik dinasti juga pernah menjadi perhatian Mahkamah Konstitusi melalui Putusan Nomor 33/PUU-XIII/2015. Dalam putusan tersebut, Mahkamah Konstitusi menyatakan bahwa pembatasan pencalonan kepala daerah berdasarkan hubungan keluarga dengan petahana bertentangan dengan UUD 1945. Putusan ini menegaskan bahwa setiap warga negara memiliki hak politik yang sama tanpa diskriminasi berdasarkan hubungan kekerabatan.</p>
+
+          <p>Namun, putusan tersebut bukan berarti membenarkan penyalahgunaan kekuasaan. Hak politik tetap harus dijalankan secara jujur dan adil. Pejabat publik tidak boleh menggunakan kewenangannya untuk memberikan keuntungan politik kepada anggota keluarga.</p>
+
+          <p>Untuk menjaga demokrasi tetap sehat, diperlukan pengawasan terhadap penggunaan kekuasaan, proses pencalonan yang transparan, serta kesadaran masyarakat dalam memilih pemimpin berdasarkan kemampuan dan integritas.</p>
+
+          <p>Sebagaimana dibahas Djoni Gunanto dalam jurnal <em>Tinjauan Kritis Politik Dinasti di Indonesia</em> (2020), fenomena politik dinasti perlu mendapat perhatian karena dapat memengaruhi kualitas demokrasi dan tata kelola pemerintahan.</p>
+
+          <p>Pada akhirnya, politik dinasti harus dilihat secara seimbang antara perlindungan hak politik warga negara dan pencegahan penyalahgunaan kekuasaan. Kekuasaan bukanlah warisan keluarga, melainkan amanah rakyat yang harus dijalankan untuk kepentingan masyarakat. Demokrasi yang sehat adalah demokrasi yang memberikan kesempatan kepada setiap warga negara untuk menjadi pemimpin berdasarkan kemampuan, integritas, dan tanggung jawab.</p>
+
+          <div class="news-references">
+            <h2>Sumber Referensi</h2>
+            <ol>
+              <li>Kenawas, Yoes C. (2023). <em>The Irony of Indonesia's Democracy: The Rise of Dynastic Politics in the Post-Suharto Era</em>. <em>Asian Journal of Comparative Politics</em>. <a href="https://doi.org/10.1177/20578911231195970" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/20578911231195970</a></li>
+              <li>Gunanto, Djoni. (2020). <em>Tinjauan Kritis Politik Dinasti di Indonesia</em>. <em>Sawala: Jurnal Administrasi Negara</em>. <a href="https://doi.org/10.30656/sawala.v8i2.2844" target="_blank" rel="noopener noreferrer">https://doi.org/10.30656/sawala.v8i2.2844</a></li>
+              <li>Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.</li>
+              <li>Putusan Mahkamah Konstitusi Nomor 33/PUU-XIII/2015.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+      <div class="col-lg-4">
+        <aside class="sidebar">
+          <div class="side-story">
+            <img src="assets/img/foto7.webp" alt="Pelaku usaha berjualan melalui siaran langsung" loading="lazy">
+            <div>
+              <span class="category-label">Ekonomi</span>
+              <h3><a href="isi-berita.html">Rupiah Tembus 18.000, UMKM Diminta Rela Untung Tipis Ketimbang Gulung Tikar</a></h3>
+              <div class="story-meta">1 jam lalu</div>
+            </div>
+          </div>
+          <div class="side-story">
+            <img src="assets/img/foto6.webp" alt="Kapolri Jenderal Listyo Sigit Prabowo" loading="lazy">
+            <div>
+              <span class="category-label">Nasional</span>
+              <h3><a href="isi-berita.html">Menelusuri Dalang Penyadapan Presiden Prabowo</a></h3>
+              <div class="story-meta">3 jam lalu</div>
+            </div>
+          </div>
+          <div class="side-story">
+            <img src="assets/img/foto4.webp" alt="Barisan polisi dengan perlengkapan pengamanan" loading="lazy">
+            <div>
+              <span class="category-label">Nasional</span>
+              <h3><a href="isi-berita.html">Kronologi 7 Polisi Surabaya Dimutasi Usai Ungkap Kasus Narkoba 3 Anggota DPRD</a></h3>
+              <div class="story-meta">4 jam lalu</div>
+            </div>
+          </div>
+          <div class="side-story">
+            <img src="assets/img/foto10.webp" alt="Suasana pusat perbelanjaan Pasar Butung Makassar" loading="lazy">
+            <div>
+              <span class="category-label">Regional</span>
+              <h3><a href="isi-berita.html">Warga Pasar Butung Makassar Keluhkan Pemadaman Listrik Bergilir, Pedagang Tutup Lebih Cepat</a></h3>
+              <div class="story-meta">5 jam lalu</div>
+            </div>
+          </div>
+          <div class="side-story">
+            <img src="assets/img/foto3.webp" alt="Sejumlah warga mengikuti kegiatan sosial" loading="lazy">
+            <div>
+              <span class="category-label">Regional</span>
+              <h3><a href="isi-berita.html">Dukungan Warga untuk Program Pertanian Berkelanjutan Meningkat di Daerah Pinggiran</a></h3>
+              <div class="story-meta">6 jam lalu</div>
+            </div>
+          </div>
+
+          <a class="shopee-ad" href="https://shopee.co.id/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Shopee">
+            <span class="shopee-ad-label">IKLAN</span>
+            <span class="shopee-ad-icon" aria-hidden="true">
+              <img src="assets/shopee-vertical.svg" alt="">
+            </span>
+            <span class="shopee-ad-copy">
+              <strong>Belanja mudah di Shopee</strong>
+              <span>Temukan berbagai kebutuhanmu di satu tempat.</span>
+            </span>
+            <span class="shopee-ad-cta">Kunjungi Shopee <span aria-hidden="true">→</span></span>
+          </a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="site-footer-main">
+        <a class="site-footer-brand" href="index.html" aria-label="Timpa.com beranda">Timpa<span>.com</span></a>
+        <p>Tajam · Terpercaya · Terdepan</p>
+        <nav class="site-footer-nav" aria-label="Navigasi footer">
+          <a href="index.html">Tentang Kami</a>
+          <a href="kolumnis.html">Kolumnis</a>
+          <a href="indeks.html">Indeks</a>
+          <a href="search-page.html?q=Nasional">Nasional</a>
+          <a href="search-page.html?q=Regional">Regional</a>
+          <a href="search-page.html?q=Ekonomi">Ekonomi</a>
+          <a href="search-page.html?q=Tekno">Tekno</a>
+          <a href="search-page.html?q=Lifestyle">Lifestyle</a>
+          <a href="search-page.html?q=Olahraga">Olahraga</a>
+          <a href="search-page.html?q=Otomotif">Otomotif</a>
+          <a href="search-page.html?q=Food">Food</a>
+          <a href="hoaks.html">Cek Fakta</a>
+        </nav>
+      </div>
+      <div class="site-footer-bottom">
+        <span>© 2026 Timpa.com. Mantap Gacor Wadidaw Acikiwir.</span>
+        <span>Berita hari ini, untuk semua.</span>
+      </div>
+    </div>
+  </footer>
+ 
+</body> 
+<script 
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.m
+in.js" integrity="sha384
+YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" 
+crossorigin="anonymous"></script> 
+</html>
